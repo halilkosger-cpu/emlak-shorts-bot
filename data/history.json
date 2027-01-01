@@ -1664,5 +1664,19 @@
     ],
     "listing": "",
     "file": "baglum-piyasa-2027-01-01-2.mp4"
+  },
+  {
+    "date": "2027-01-02",
+    "slot": 1,
+    "kind": "piyasa",
+    "title": "Ankara Emlak Başlıkları ve Bağlum Değerlendirmesi",
+    "media": [
+      "medya/genel/WhatsApp Image 2026-09-24 at 11.51.17.jpeg",
+      "medya/genel/WhatsApp Image 2026-09-24 at 11.51.18 (1).jpeg",
+      "medya/genel/WhatsApp Image 2026-09-24 at 11.51.18.jpeg",
+      "medya/genel/WhatsApp Video 2026-09-24 at 11.51.16.mp4"
+    ],
+    "listing": "",
+    "file": "baglum-piyasa-2027-01-02-1.mp4"
   }
 ]
